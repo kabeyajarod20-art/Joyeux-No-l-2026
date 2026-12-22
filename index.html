@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Joyeux Noël 2026 🎄</title>
+
+<style>
+
+/* CONFIGURATION GENERALE */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: radial-gradient(circle at top, #174477, #061225 80%);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow-x: hidden;
+    padding: 30px 0;
+}
+
+/* LUMIERE */
+
+.glow {
+    position: fixed;
+    width: 300px;
+    height: 300px;
+    background: #00aaff;
+    filter: blur(150px);
+    opacity: 0.25;
+    top: 10%;
+    left: 10%;
+}
+
+/* CARTE PRINCIPALE */
+
+.container {
+    position: relative;
+    z-index: 2;
+    width: 90%;
+    max-width: 750px;
+    padding: 40px 25px;
+    text-align: center;
+    background: rgba(255,255,255,0.08);
+    border: 1px solid rgba(255,255,255,0.2);
+    border-radius: 25px;
+    backdrop-filter: blur(12px);
+    box-shadow: 0 0 40px rgba(0,0,0,0.4);
+    animation: apparition 1.5s ease;
+}
+
+@keyframes apparition {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* SOUS-TITRE */
+
+.subtitle {
+    color: #ffd76a;
+    letter-spacing: 4px;
+    font-size: 13px;
+    margin-bottom: 20px;
+}
+
+/* SAPIN */
+
+.tree {
+    font-size: 90px;
+    animation: flotter 3s infinite ease-in-out;
+    filter: drop-shadow(0 0 15px gold);
+}
+
+@keyframes flotter {
+    50% {
+        transform: translateY(-15px);
+    }
+}
+
+/* TITRE */
+
+h1 {
+    font-size: clamp(35px, 8vw, 65px);
+    color: #ffd76a;
+    margin: 15px 0;
+    text-shadow: 0 0 20px gold;
+    animation: lumiere 2s infinite alternate;
+}
+
+@keyframes lumiere {
+    from {
+        text-shadow: 0 0 10px gold;
+    }
+
+    to {
+        text-shadow: 0 0 30px orange;
+    }
+}
+
+/* SEPARATEUR */
+
+.line {
+    width: 100px;
+    height: 3px;
+    background: gold;
+    margin: 20px auto;
+    border-radius: 10px;
+}
+
+/* TEXTE PRINCIPAL */
+
+.message {
+    font-size: 16px;
+    line-height: 1.8;
+    color: #e5edf8;
+}
+
+/* BOUTONS */
+
+.messages {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 30px;
+}
+
+button {
+    padding: 14px 20px;
+    border: none;
+    border-radius: 30px;
+    background: linear-gradient(45deg, #d99b28, #ffe28a);
+    color: #14213a;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.4s;
+}
+
+button:hover {
+    transform: scale(1.08);
+    box-shadow: 0 0 25px gold;
+}
+
+/* MESSAGES CACHES */
+
+.secret {
+    display: none;
+    width: 100%;
+    padding: 20px;
+    margin-top: 15px;
+    color: #ffe28a;
+    font-size: 16px;
+    line-height: 1.8;
+    background: rgba(255,215,106,0.08);
+    border: 1px solid rgba(255,215,106,0.4);
+    border-radius: 15px;
+    animation: apparition 0.8s ease;
+}
+
+/* PIED DE PAGE */
+
+.footer {
+    margin-top: 35px;
+    font-size: 12px;
+    color: #b8c8dc;
+}
+
+/* FLOCONS DE NEIGE */
+
+.snow {
+    position: fixed;
+    top: -20px;
+    color: white;
+    pointer-events: none;
+    z-index: 1;
+    animation: tomber linear forwards;
+}
+
+@keyframes tomber {
+    to {
+        transform: translateY(110vh) rotate(360deg);
+    }
+}
+
+/* TELEPHONE */
+
+@media(max-width: 500px) {
+
+    .container {
+        padding: 30px 18px;
+    }
+
+    .tree {
+        font-size: 70px;
+    }
+
+    .message {
+        font-size: 14px;
+    }
+
+    button {
+        padding: 12px 15px;
+        font-size: 12px;
+    }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="glow"></div>
+
+<!-- CONTENU DU SITE -->
+
+<div class="container">
+
+    <p class="subtitle">
+        ✨ DESIGNED BY JAROD.M ✨
+    </p>
+
+    <div class="tree">
+        🎄
+    </div>
+
+    <h1>JOYEUX NOËL</h1>
+
+    <div class="line"></div>
+
+    <p class="message">
+
+        En cette merveilleuse période de Noël,
+        que la paix, l'amour, la joie et le bonheur
+        remplissent vos cœurs et vos maisons.
+
+        <br><br>
+
+        Que cette fête soit remplie de beaux moments,
+        de sourires et de souvenirs inoubliables.
+
+        <br><br>
+
+        Je vous souhaite un merveilleux Noël
+        et une excellente année 2027 !
+
+    </p>
+
+    <!-- LES TROIS BOUTONS -->
+
+    <div class="messages">
+
+        <button onclick="decouvrir(1)">
+            🎁 Message 1
+        </button>
+
+        <button onclick="decouvrir(2)">
+            ✨ Message 2
+        </button>
+
+        <button onclick="decouvrir(3)">
+            ❤️ Message 3
+        </button>
+
+    </div>
+
+    <!-- MESSAGE 1 -->
+
+    <div id="message1" class="secret">
+
+        🎄 Que cette fête de Noël apporte dans ta vie
+        la paix, le bonheur, la réussite et beaucoup
+        d'amour.
+
+        Que chaque jour soit une nouvelle occasion
+        de sourire et de réaliser tes rêves.
+        <br>
+        "Joyeux Noël !"
+
+    </div>
+
+    <!-- MESSAGE 2 -->
+
+    <div id="message2" class="secret">
+
+        🌟 En cette période magique, que chaque étoile
+        illumine ton chemin et que chaque sourire
+        devienne un beau souvenir.
+
+        Que la joie accompagne tes pas et que
+        l'année à venir soit pleine de belles surprises.
+        <br>
+        "Bonnes fêtes !"
+
+    </div>
+
+    <!-- MESSAGE 3 -->
+
+    <div id="message3" class="secret">
+
+        ❤️ Le plus beau cadeau de Noël n'est pas
+        matériel : c'est l'amour, la famille,
+        l'amitié et le bonheur de partager.
+
+        Profitons de chaque instant avec ceux
+        qui rendent notre vie magnifique.
+        <br>
+        "Passe un merveilleux Noël !"
+
+    </div>
+
+    <div class="footer">
+
+       ✨ © 2026 - DESIGNED BY JAROD.M ✨
+
+    </div>
+
+</div>
+
+<script>
+
+/* CREATION DES FLOCONS */
+
+function creerNeige() {
+
+    const flocon = document.createElement("div");
+
+    flocon.className = "snow";
+    flocon.innerHTML = "❄";
+
+    flocon.style.left = Math.random() * 100 + "vw";
+
+    flocon.style.fontSize =
+        (Math.random() * 15 + 10) + "px";
+
+    flocon.style.opacity = Math.random();
+
+    flocon.style.animationDuration =
+        (Math.random() * 5 + 4) + "s";
+
+    document.body.appendChild(flocon);
+
+    setTimeout(() => {
+        flocon.remove();
+    }, 9000);
+
+}
+
+setInterval(creerNeige, 180);
+
+
+/* AFFICHAGE DES TROIS MESSAGES */
+
+function decouvrir(numero) {
+
+    // Cacher tous les messages
+
+    document.querySelectorAll(".secret").forEach(message => {
+
+        message.style.display = "none";
+
+    });
+
+    // Afficher le message choisi
+
+    const message = document.getElementById("message" + numero);
+
+    message.style.display = "block";
+
+}
+
+</script>
+
+</body>
+</html>
